@@ -25,9 +25,7 @@ public class NotificationService {
     private TelegramBot telegramBot;
 
     public void sendNotifications() {
-
         LocalDateTime now = LocalDateTime.now().truncatedTo(ChronoUnit.MINUTES);
-
         List<NotificationTask> tasks = notificationTaskRepository.findByNotificationDateTime(now);
 
         logger.info("Найдено напоминаний для отправки: {}", tasks.size());

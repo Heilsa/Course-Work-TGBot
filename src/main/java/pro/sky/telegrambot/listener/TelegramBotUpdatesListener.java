@@ -49,19 +49,6 @@ public class TelegramBotUpdatesListener implements UpdatesListener {
                 String messageText = update.message().text();
                 Long chatId = update.message().chat().id();
 
-                // ===== ОТЛАДКА: показываем точное сообщение =====
-                logger.info("=== ОТЛАДКА ===");
-                logger.info("Длина сообщения: {}", messageText.length());
-                logger.info("Оригинальное сообщение: '{}'", messageText);
-                // Показываем каждый символ
-                StringBuilder sb = new StringBuilder();
-                for (char c : messageText.toCharArray()) {
-                    sb.append(c).append("(").append((int) c).append(") ");
-                }
-                logger.info("Символы: {}", sb.toString());
-                logger.info("=== КОНЕЦ ОТЛАДКИ ===");
-                // =============================
-
                 logger.info("Получено сообщение: {} от chatId: {}", messageText, chatId);
 
                 if ("/start".equals(messageText)) {

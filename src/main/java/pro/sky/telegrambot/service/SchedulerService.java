@@ -19,5 +19,4 @@ public class SchedulerService {
         logger.info("Запуск проверки напоминаний...");
         notificationService.sendNotifications();
     }
-
 }

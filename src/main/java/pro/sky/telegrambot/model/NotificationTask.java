@@ -29,37 +29,17 @@ public class NotificationTask {
         this.notificationDateTime = notificationDateTime;
     }
 
-    public Long getId() {
-        return id;
-    }
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
 
-    public void setId(Long id) {
-        this.id = id;
-    }
+    public Long getChatId() { return chatId; }
+    public void setChatId(Long chatId) { this.chatId = chatId; }
 
-    public Long getChatId() {
-        return chatId;
-    }
+    public String getMessageText() { return messageText; }
+    public void setMessageText(String messageText) { this.messageText = messageText; }
 
-    public void setChatId(Long chatId) {
-        this.chatId = chatId;
-    }
-
-    public String getMessageText() {
-        return messageText;
-    }
-
-    public void setMessageText(String messageText) {
-        this.messageText = messageText;
-    }
-
-    public LocalDateTime getNotificationDateTime() {
-        return notificationDateTime;
-    }
-
-    public void setNotificationDateTime(LocalDateTime notificationDateTime) {
-        this.notificationDateTime = notificationDateTime;
-    }
+    public LocalDateTime getNotificationDateTime() { return notificationDateTime; }
+    public void setNotificationDateTime(LocalDateTime notificationDateTime) { this.notificationDateTime = notificationDateTime; }
 
     @Override
     public String toString() {
